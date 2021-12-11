@@ -7,7 +7,7 @@ These are instructions on how to use the Dupery mod to customise the pool of dup
 You can customise the pool of printable duplicants by editing the **.json** files in the mod's folder. You must start the game
 once with the mod enabled for the these files to be created. At this point, you can navigate to your Duper mod folder at `C:\Users\<user>\Documents\Klei\OxygenNotIncluded\mods\Steam` (or wherever it is on your computer) and you should see something like this:
 
-![Files in the mod folder](https://i.imgur.com/Q6mi0X5.png)
+![Files in the mod folder](https://i.imgur.com/RphlGgh.png)
 
 The ones we care about are `PERSONALITIES.json` and `OVERRIDE_PERSONALITIES.json`. There may be others you want to edit, but they will be explained at the end. If you haven't got your file extensions enabled in Windows, you will not see the **.json** extension. That's OK, you can still edit them with any text editor.
 
