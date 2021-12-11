@@ -33,4 +33,4 @@ Recipe for making a Cassidy:
 
 - Finally, the `mod.yaml` and `mod_info.yaml` files contain basic mod information.
 
-That's it! If you have all of those things, and the Dupery mod is installed, then your character mod should work. If you're having trouble, leave a comment on the Dupery Workshop page or here on GitHub.
+That's it! If you have all of those things, and the Dupery mod is installed, then your character mod should work. If you're having trouble, leave a comment on the [Dupery Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=2679326313) or create an issue here on GitHub.
