@@ -1,0 +1,36 @@
+You can make your own character mod to share with others by following a simple recipe, and ensuring that Dupery is listed as a requirement.
+
+We'll use the "Print Cassidy" mod (available on the Workshop here) as an example.
+
+![Cassidy example](https://i.imgur.com/IEHVswt.png)
+
+First of all, you'll want to download the Print Cassidy mod and open up the mod folder to view the files. There are no `.dll`s so it should be easy to see what's going on, but we'll go through each piece now. Before that though, if you're considering making a mod for Oxygen Not Included, you should definitely take a look at [this introductory guide](https://github.com/Cairath/Oxygen-Not-Included-Modding/wiki), to give you an idea of how it all works.
+
+Recipe for making a Cassidy:
+
+- To add the custom pink hair, a custom anim was used. This requires creating an "anim" folder, containing an "assets" folder, containing a folder named after your anim ("printcassidy_accessories", in this case). This is an anim folder which stores the `.png` `_build.bytes` and `_anim.bytes` files for the unique hairstyle cassidy is sporting. Refer to the [Animations section](https://github.com/Cairath/Oxygen-Not-Included-Modding/wiki/Animations) of the modding guide to learn how to create these.
+
+- Next you'll need a "personalities.json" file containing the name, description, traits and appearance data (more than one personality can be added to this file):
+
+```json
+{
+  "CASSIDY": {
+    "Printable": true,
+    "Name": "Cassidy",
+    "Description": "This {0} doesn't understand right angles.",
+    "Gender": "Female",
+    "StressTrait": "UglyCrier",
+    "JoyTrait": "BalloonArtist",
+    "HeadShape": "3",
+    "Eyes": "2",
+    "Hair": "hair_cassidy",
+    "Body": "1"
+  }
+}
+```
+
+- The "strings" folder contains localisation files. These are, of course, optional. However, if you don't have an "anim" folder or a "strings" folder, then the game will not recognise your mod and you will not be able to activate it in the mod list. Adding localisation is an easy way around that.
+
+- Finally, the `mod.yaml` and `mod_info.yaml` files contain basic mod information.
+
+That's it! If you have all of those things, and the Dupery mod is installed, then your character mod should work. If you're having trouble, leave a comment on the Dupery Workshop page or here on GitHub.
