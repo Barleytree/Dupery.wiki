@@ -5,7 +5,7 @@ These are instructions on how to use the Dupery mod to customise the pool of dup
 ## How do I do stuff?
 
 You can customise the pool of printable duplicants by editing the **.json** files in the mod's folder. You must start the game
-once with the mod enabled for the these files to be created. At this point, you can navigate to your Duper mod folder at `C:\Users\<user>\Documents\Klei\OxygenNotIncluded\mods\Steam` (or wherever it is on your computer) and you should see something like this:
+once with the mod enabled for the these files to be created. At this point, you can navigate to your Duper mod folder at `C:\Users\<user>\Documents\Klei\OxygenNotIncluded\mods\Steam` (or wherever it is on your computer) and you should see a collection of files like this:
 
 ![Files in the mod folder](https://i.imgur.com/RphlGgh.png)
 
