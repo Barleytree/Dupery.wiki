@@ -153,4 +153,4 @@ not be affected (`accessory_id_cache.json` is a special case, see above).
 If the problem is a JSON syntax error, then you may be able to fix it by checking for missing commas,
 quotation marks, colons or curly braces in the files. JSON can be annoyingly pedantic with these things.
 
-If you've tried the above and still can't solve the problem, then report it on the mod's Steam Workshop page or here on GitHub.
+If you've tried the above and still can't solve the problem, then report it on the mod's [Steam Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=2679326313) or here on GitHub.
