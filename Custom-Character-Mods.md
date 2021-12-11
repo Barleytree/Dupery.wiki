@@ -1,6 +1,6 @@
 You can make your own character mod to share with others by following a simple recipe, and ensuring that Dupery is listed as a requirement.
 
-We'll use the "Print Cassidy" mod (available on the Workshop here) as an example.
+We'll use the "Print Cassidy" mod (available on the Workshop [here](https://steamcommunity.com/sharedfiles/filedetails/?id=2679412035)) as an example.
 
 ![Cassidy example](https://i.imgur.com/IEHVswt.png)
 
