@@ -31,7 +31,7 @@ Recipe for making a Cassidy:
 }
 ```
 
-*Note that the "Hair" property is referencing Cassidy's custom hairstyle by its animation ID from the anim.
+*Note that the "Hair" property is referencing Cassidy's custom hairstyle by its animation ID from the anim.*
 
 - The "strings" folder contains localisation files. These are, of course, optional. However, if you don't have an "anim" folder or a "strings" folder, then the game will not recognise your mod and you will not be able to activate it in the mod list. Adding localisation is an easy way around that.
 
