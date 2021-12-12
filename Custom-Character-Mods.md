@@ -4,11 +4,13 @@ We'll use the "Print Cassidy" mod (available on the Workshop [here](https://stea
 
 ![Cassidy example](https://i.imgur.com/IEHVswt.png)
 
-First of all, you'll want to download the Print Cassidy mod and open up the mod folder to view the files. There are no `.dll`s so it should be easy to see what's going on, but we'll go through each piece now. Before that though, if you're considering making a mod for Oxygen Not Included, you should definitely take a look at [this introductory guide](https://github.com/Cairath/Oxygen-Not-Included-Modding/wiki), to give you an idea of how it all works.
+The all of the files are available [here on GitHub](https://github.com/Barleytree/Dupery/tree/main/ExampleCharacterMod) for reference. Refer to the REAME in that folder for extra help.
+
+First of all, look at the files in the [mod folder](https://github.com/Barleytree/Dupery/tree/main/ExampleCharacterMod/mod_folder) (these are what you get when you download Print Cassidy from the Steam Workshop. There are no `.dll`s so it should be easy to see what's going on, but we'll go through each piece now. Before that though, if you're considering making a mod for Oxygen Not Included, you should definitely take a look at [this introductory guide](https://github.com/Cairath/Oxygen-Not-Included-Modding/wiki), to give you an idea of how it all works.
 
 Recipe for making a Cassidy:
 
-- To add the custom pink hair, a custom anim was used. This requires creating an "anim" folder, containing an "assets" folder, containing a folder named after your anim ("printcassidy_accessories", in this case). This is an anim folder which stores the `.png` `_build.bytes` and `_anim.bytes` files for the unique hairstyle cassidy is sporting. Refer to the [Animations section](https://github.com/Cairath/Oxygen-Not-Included-Modding/wiki/Animations) of the modding guide to learn how to create these.
+- To add the custom pink hair, a custom anim was used. This requires creating an "anim" folder, containing an "assets" folder, containing a folder named after your anim ("printcassidy_accessories", in this case). This is an anim folder which stores the `.png` `_build.bytes` and `_anim.bytes` files for the unique hairstyle cassidy is sporting. Refer to the [Animations section](https://github.com/Cairath/Oxygen-Not-Included-Modding/wiki/Animations) of the modding guide to learn how to create these. You can also take a look at the source files used to build Cassidy's hair [here](https://github.com/Barleytree/Dupery/tree/main/ExampleCharacterMod/anim_source).
 
 - Next you'll need a "personalities.json" file containing the name, description, traits and appearance data (more than one personality can be added to this file):
 
