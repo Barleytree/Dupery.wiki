@@ -4,7 +4,7 @@ We'll use the "Print Cassidy" mod (available on the Workshop [here](https://stea
 
 ![Cassidy example](https://i.imgur.com/IEHVswt.png)
 
-The all of the files are available [here on GitHub](https://github.com/Barleytree/Dupery/tree/main/ExampleCharacterMod) for reference. Refer to the REAME in that folder for extra help.
+The all of the files used to create the mod are available [here on GitHub](https://github.com/Barleytree/Dupery/tree/main/ExampleCharacterMod) for reference. Refer to the REAME in that folder for extra help.
 
 First of all, look at the files in the [mod folder](https://github.com/Barleytree/Dupery/tree/main/ExampleCharacterMod/mod_folder) (these are what you get when you download Print Cassidy from the Steam Workshop. There are no `.dll`s so it should be easy to see what's going on, but we'll go through each piece now. Before that though, if you're considering making a mod for Oxygen Not Included, you should definitely take a look at [this introductory guide](https://github.com/Cairath/Oxygen-Not-Included-Modding/wiki), to give you an idea of how it all works.
 
