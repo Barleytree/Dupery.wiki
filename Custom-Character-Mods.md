@@ -10,7 +10,7 @@ First of all, take a look at the files in the [mod folder](https://github.com/Ba
 
 Recipe for making a Cassidy:
 
-- First you'll need a "personalities.json" file containing the name, description, traits and appearance data (more than one personality can be added to this file). This file also marks your mod as a Dupery compatible mod (for the purpose of loading anims), so even if you're not creating any dupes, you should add this file (it can be empty).
+- First you'll need a "personalities.json" file containing the name, description, traits and appearance data (more than one personality can be added to this file). _This file also marks your mod as a Dupery compatible mod (for the purpose of loading anims), so even if you're not creating any dupes, you should add this file (it can be empty)._
 
 ```json
 {
