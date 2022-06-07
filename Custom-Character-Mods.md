@@ -10,9 +10,27 @@ First of all, take a look at the files in the [mod folder](https://github.com/Ba
 
 Recipe for making a Cassidy:
 
-- To add the custom pink hair, a custom anim was used. This requires creating an "anim" folder, containing an "assets" folder, containing a folder named after your anim ("printcassidy_accessories", in this case). This is an anim folder which stores the `.png` `_build.bytes` and `_anim.bytes` files for the unique hairstyle cassidy is sporting. Refer to the [Animations section](https://github.com/Cairath/Oxygen-Not-Included-Modding/wiki/Animations) of the modding guide to learn how to create these. You can also take a look at the source files used to build Cassidy's hair [here](https://github.com/Barleytree/Example-Character-Mod/tree/main/anim_source) (the README in the folder above gives a basic explanation of how the files are compiled).
+- First you'll need a "personalities.json" file containing the name, description, traits and appearance data (more than one personality can be added to this file). This file also marks your mod as a Dupery compatible mod (for the purpose of loading anims), so even if you're not creating any dupes, you should add this file (it can be empty).
 
-- Next you'll need a "personalities.json" file containing the name, description, traits and appearance data (more than one personality can be added to this file):
+```json
+{
+  "CASSIDY": {
+    "Printable": true,
+    "Name": "Cassidy",
+    "Description": "This {0} doesn't understand right angles.",
+    "Gender": "Female",
+    "StressTrait": "UglyCrier",
+    "JoyTrait": "BalloonArtist",
+    "HeadShape": "3",
+    "Eyes": "2",
+    "Body": "1"
+  }
+}
+```
+
+*Note that the "Hair" property is missing, this will be a reference to an anim that we'll add in the next step.*
+
+- To add the custom pink hair, a custom anim was used. This requires creating an "anim" folder, containing an "assets" folder, containing a folder named after your anim ("printcassidy_accessories", in this case). This is an anim folder which stores the `.png` `_build.bytes` and `_anim.bytes` files for the unique hairstyle cassidy is sporting. Refer to the [Animations section](https://github.com/Cairath/Oxygen-Not-Included-Modding/wiki/Animations) of the modding guide to learn how to create these. You can also take a look at the source files used to build Cassidy's hair [here](https://github.com/Barleytree/Example-Character-Mod/tree/main/anim_source) (the README in the folder above gives a basic explanation of how the files are compiled). You can now reference the "hair_cassidy" anim ID in the personalities.json:
 
 ```json
 {
@@ -30,8 +48,6 @@ Recipe for making a Cassidy:
   }
 }
 ```
-
-*Note that the "Hair" property is referencing Cassidy's custom hairstyle by its animation ID from the anim.*
 
 - The "strings" folder contains localisation files. These are, of course, optional. However, if you don't have an "anim" folder or a "strings" folder, then the game will not recognise your mod and you will not be able to activate it in the mod list. Adding localisation is an easy way around that.
 
