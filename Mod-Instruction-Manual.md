@@ -86,7 +86,7 @@ Some properties, like `Name` are flexible and can have any value. Other properti
 
 The appearance traits `HeadShape`, `Eyes`, `Hair` and `Body` must be numbers within certain ranges, corresponding to the different variants of that accessory. Here's an image showing them all off:
 
-![All vanilla accessory numbers](https://i.imgur.com/u6FEvd0.png)
+![All vanilla accessory numbers](https://i.imgur.com/6HR79xf.png)
 
 *Custom accessories can also be added by other mods, and referred to by their string id.*
 
