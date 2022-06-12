@@ -77,12 +77,14 @@ Some properties, like `Name` are flexible and can have any value. Other properti
 - **"StressVomiter"** Vomit when stressed
 - **"UglyCrier"** Cry when stressed
 - **"BingeEater"** Eat when stressed
+- **"Banshee"** Wails uncontrollably when stressed
 
 #### Joy traits:
 - **"BalloonArtist"** Make balloons when happy
 - **"SparkleStreaker"** Sparkle streaking gives buffs to other duplicants
 - **"StickerBomber"** Plant stickers when happy
 - **"SuperProductive"** Stronk when happy
+- **"HappySinger"** AKA "Yodeler", sings when happy
 
 The appearance traits `HeadShape`, `Eyes`, `Hair` and `Body` must be numbers within certain ranges, corresponding to the different variants of that accessory. Here's an image showing them all off:
 
