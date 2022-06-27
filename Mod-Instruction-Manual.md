@@ -70,7 +70,7 @@ It may take a few clicks of the "REROLL" button, but you should eventually see y
 
 Duplicant personalities are made of a set of properties with fixed IDs (the keys in the key/value map). For example, `Name`, `Description` and `Gender`. You must use the names exactly as they are written here for the personality to be valid, so Capitalising the start of each word is important. Quoting each value in the file is also important for JSON to treat them as strings.
 
-Some properties, like `Name` are flexible and can have any value. Other properties, like `StressTrait` and `JoyTrait` refer to properties in the game and can only have a specific values. Here are all of the possible "joy" and "stress" traits (as of writing):
+Some properties, like `Name` are flexible and can have any value. Other properties, like `StressTrait` and `JoyTrait` refer to properties in the game and can only have a specific values. Here are all of the possible "joy" and "stress" traits (as of writing), as well as the three possible values for gender:
 
 #### Stress traits:
 - **"Aggressive"** In game this is Destructive, makes them break stuff when stressed
@@ -85,6 +85,11 @@ Some properties, like `Name` are flexible and can have any value. Other properti
 - **"StickerBomber"** Plant stickers when happy
 - **"SuperProductive"** Stronk when happy
 - **"HappySinger"** AKA "Yodeler", sings when happy
+
+#### Gender:
+- **"Female"**
+- **"NB"**
+- **"Male"**
 
 The appearance traits `HeadShape`, `Eyes`, `Hair` and `Body` must be numbers within certain ranges, corresponding to the different variants of that accessory. Here's an image showing them all off:
 
