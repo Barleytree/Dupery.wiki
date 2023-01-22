@@ -91,10 +91,9 @@ Some properties, like `Name` are flexible and can have any value. Other properti
 - **"NB"**
 - **"Male"**
 
-The appearance traits `HeadShape`, `Eyes`, `Hair` and `Body` must be numbers within certain ranges, corresponding to the different variants of that accessory. Here's an image showing them all off:
+The appearance traits `HeadShape`, `Eyes`, `Hair` and `Body` must be numbers within certain ranges, corresponding to the different variants of that accessory. Here's an image showing them all off (credit to Ashotep on Steam for the image including accessories from the "Print Cassidy" and "So Many Dupes" mods):
 
-![All vanilla accessory numbers](https://i.imgur.com/6HR79xf.png)
-![All vanilla accessory numbers](https://imgur.com/a/hDd3KAJ)
+![All vanilla accessory numbers](https://i.imgur.com/tE6Bvn5.png)
 
 *Custom accessories can also be added by other mods, and referred to by their string id.*
 
